@@ -1,4 +1,4 @@
-                                                  INTRO TO CIS ASSIGNMENT 
+                                                  INTRO TO CIS ASSIGNMENT    https://github.com/cahlencochran/Intro-to-cis-.wiki.git
 
 -Abstract
 5g network is a reliable network for outdoor and indoors and covers enough ground for you to connect
